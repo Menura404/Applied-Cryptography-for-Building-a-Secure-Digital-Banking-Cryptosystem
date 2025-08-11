@@ -1,4 +1,7 @@
 # Applied-Cryptography-for-Building-a-Secure-Digital-Banking-Cryptosystem
+
+![Cryptography-TintedFeature-Image width-600](https://github.com/user-attachments/assets/1645b755-b47c-4969-8784-7c8ae6ed16da) 
+
 Developed a hybrid cryptographic system for a simulated digital banking environment, integrating custom symmetric ciphers, a bespoke PRNG, RSA-based key exchange, a custom hash function, and digital signatures to ensure data confidentiality, integrity, and authenticity.
 
 This repository showcases my ability to **design, implement, and evaluate** cryptographic mechanisms while comparing them against industry standards like **AES** and **SHA**.
