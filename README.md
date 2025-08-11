@@ -29,4 +29,25 @@ This repository showcases my ability to **design, implement, and evaluate** cryp
 - **Python Programming** for Cryptographic Applications
 - Technical Documentation & Critical Reflection
 
+📦 applied-cryptography-secure-banking
+┣ 📜 README.md # Project documentation
+┣ 📜 LICENSE # License file
+┣ 📂 part1_symmetric
+┃ ┣ 📜 prng.py # Custom PRNG implementation
+┃ ┣ 📜 stream_cipher.py # Stream cipher encryption/decryption
+┃ ┣ 📜 block_cipher.py # Block cipher implementation
+┃ ┗ 📜 test_symmetric.py # Unit tests for Part 1
+┣ 📂 part2_asymmetric
+┃ ┣ 📜 rsa_keygen.py # RSA key generation
+┃ ┣ 📜 rsa_encrypt.py # RSA encryption/decryption
+┃ ┣ 📜 custom_hash.py # Custom hashing algorithm
+┃ ┣ 📜 digital_signature.py # Digital signature creation/verification
+┃ ┗ 📜 test_asymmetric.py # Unit tests for Part 2
+┣ 📂 analysis
+┃ ┣ 📜 security_analysis.md # Strengths & weaknesses vs. industry standards
+┃ ┗ 📜 performance_metrics.csv # Benchmark results
+┗ 📂 docs
+┗ 📜 report.pdf # Final academic report
+
+
  **Author: P.M.Menura Binath**  
